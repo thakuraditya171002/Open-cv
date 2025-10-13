@@ -5,7 +5,7 @@ def save():
     age=int(xy)
     new_age=2025-age
     result.config(text=f"Your age is {new_age} year old...!")
-
+    input1.delete("0",tk.END)
 
 app=tk.Tk()
 app.geometry("800x400")
@@ -23,5 +23,6 @@ btn.pack(pady=20)
 
 result=tk.Label(app,text="",font=("robert",20,"bold"),foreground="red",background="lightgreen")
 result.pack(pady=20)
+
 
 app.mainloop()
